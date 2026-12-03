@@ -22,8 +22,7 @@ The goal is to build a well-organized knowledge base that helps me track my prog
 ```text
 StarDocs/
 ├── README.md
-├── 01_Programming/              # Programming languages and concepts
-└── 02_Web-Development/          # Frontend and backend technologies 
+├── Programming/              # Programming languages and concepts
 ```
 
 Each category contains dedicated folders for individual technologies and topics, with their own documentation, practical examples, and relevant resources.
