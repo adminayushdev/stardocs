@@ -2,7 +2,7 @@
 
 Welcome to **StarDocs** !
 
-StarDocs is my personal knowledge hub where I document my technical learning journey, explore new technologies, and organize my knowledge through structured documentation and practical projects.
+StarDocs is my personal knowledge docs where I document my technical learning journey, explore new technologies, and organize my knowledge through structured documentation and practical projects.
 
 ## 🎯 What is StarDocs?
 
