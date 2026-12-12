@@ -24,7 +24,7 @@ StarDocs/
 ├── README.md
 ├── Programming/              # Programming languages and concepts
 └── Web_development/          # Web development technologies and concepts
-
+```
 
 Each category contains dedicated folders for individual technologies and topics, with their own documentation, practical examples, and relevant resources.
 
