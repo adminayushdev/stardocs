@@ -37,7 +37,7 @@ if age >= 18:
     print("You are eligible to vote.")
 ```
 
-**Output:**
+**Console Output:**
 ```text
 You are eligible to vote.
 ```
@@ -66,7 +66,7 @@ else:
     print("Odd Number")
 ```
 
-**Output:**
+**Console Output:**
 ```text
 Odd Number
 ```
@@ -107,7 +107,7 @@ else:
     print("Fail")
 ```
 
-**Output:**
+**Console Output:**
 ```text
 Grade B
 ```
@@ -145,7 +145,7 @@ else:
     print("Entry not allowed")
 ```
 
-**Output:**
+**Console Output:**
 ```text
 Entry allowed
 ```
@@ -183,22 +183,45 @@ if age >= 18 and has_id:
     print("Access Granted")
 ```
 
-**Output:**
+**Console Output:**
 ```text
 Access Granted
 ```
 
-## 9. Important Points to Remember
+## 9. Truthy and Falsy Values
+
+Conditions can use values other than `True` and `False`. Python evaluates values by their truth value.
+
+Common falsy values include `False`, `None`, numeric zero, and empty strings or collections. Most other values are truthy.
+
+### Example: Checking an Empty String
+
+```python
+username = ""
+
+if username:
+    print("Username provided")
+else:
+    print("Username is empty")
+```
+
+**Console Output:**
+
+```text
+Username is empty
+```
+
+## 10. Important Points to Remember
 
 1. Conditional statements help programs make decisions.
 2. Python uses indentation to define code blocks.
 3. A colon (`:`) is required after `if`, `elif`, and `else`.
 4. The `elif` statement can be used multiple times.
 5. The `else` statement is optional.
-6. Conditions evaluate to either `True` or `False`.
+6. Conditions are evaluated by truth value; comparison expressions normally produce `True` or `False`.
 7. Nested conditions allow multiple levels of decision-making.
 
-## 10. Summary
+## 11. Summary
 
 | Statement | Purpose |
 |---|---|
@@ -207,7 +230,7 @@ Access Granted
 | `if-elif-else` | Checks multiple conditions. |
 | Nested `if` | Checks conditions inside other conditions. |
 
-## 11. Practice Questions
+## 12. Practice Questions
 
 1. Write a program to check whether a number is positive or negative.
 2. Write a program to check whether a number is even or odd.
@@ -219,4 +242,15 @@ Access Granted
 
 ---
 
-**Conclusion:** Conditional statements are an essential part of programming because they allow programs to make decisions and execute code based on different situations.
+## 13. Quick Revision
+
+| Structure | Purpose |
+|---|---|
+| `if` | Runs a block when a condition is truthy |
+| `if-else` | Selects between two paths |
+| `if-elif-else` | Selects from multiple paths |
+| Nested `if` | Checks a condition inside another condition |
+| `and` / `or` / `not` | Combines or reverses conditions |
+| Truthy / falsy | Values Python treats as true or false in conditions |
+
+**Conclusion:** Conditional statements allow programs to choose actions based on conditions.

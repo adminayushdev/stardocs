@@ -446,3 +446,18 @@ age = 20
 Python keywords are the building blocks of Python syntax. They help programmers define conditions, loops, functions, classes, exception handling, and other programming operations.
 
 Understanding Python keywords is essential for writing correct and readable Python programs.
+
+## 10. Quick Revision
+
+| Group | Examples |
+|---|---|
+| Conditions | `if`, `elif`, `else` |
+| Loops | `for`, `while`, `break`, `continue` |
+| Functions and classes | `def`, `return`, `lambda`, `class` |
+| Logic | `and`, `or`, `not` |
+| Exceptions | `try`, `except`, `finally`, `raise` |
+| Imports | `import`, `from`, `as` |
+| Scope | `global`, `nonlocal` |
+| Special values | `True`, `False`, `None` |
+
+Use the `keyword` module to inspect the keywords supported by the installed Python version.

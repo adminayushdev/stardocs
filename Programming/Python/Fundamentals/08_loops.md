@@ -37,7 +37,7 @@ for i in range(1, 6):
     print(i)
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 1
@@ -56,7 +56,7 @@ for fruit in fruits:
     print(fruit)
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 Apple
@@ -97,7 +97,7 @@ while i <= 5:
     i += 1
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 1
@@ -119,7 +119,7 @@ while count > 0:
 print("Done!")
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 5
@@ -147,7 +147,7 @@ for i in range(1, 6):
     print(i)
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 1
@@ -165,7 +165,7 @@ for i in range(1, 6):
     print(i)
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 1
@@ -185,7 +185,7 @@ for i in range(1, 6):
     print(i)
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 1
@@ -209,7 +209,7 @@ for i in range(1, 4):
         print(i, j)
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 1 1
@@ -248,7 +248,29 @@ while True:
 
 ---
 
-## 9. Important Points to Remember
+## 9. The `else` Clause in Loops
+
+The `else` block after a `for` or `while` loop runs when the loop completes normally. It does not run when the loop exits using `break`.
+
+### Example: `for-else`
+
+```python
+for number in range(1, 4):
+    print(number)
+else:
+    print("Loop completed")
+```
+
+**Console Output:**
+
+```text
+1
+2
+3
+Loop completed
+```
+
+## 10. Important Points to Remember
 
 - Python has two main loops: `for` and `while`.
 - Indentation is mandatory inside loops.
@@ -261,7 +283,7 @@ while True:
 
 ---
 
-## 10. Practice Questions
+## 11. Practice Questions
 
 1. Print numbers from 1 to 10 using a `for` loop.
 2. Print even numbers between 1 and 20.
@@ -270,11 +292,26 @@ while True:
 5. Reverse a number using a `while` loop.
 6. Calculate the factorial of a number.
 7. Print all elements of a list.
-8. Print the following pattern:
+8. Print this pattern using nested loops:
 
+```text
+*
+* *
+* * *
+* * * *
+```
+9. Explain the difference between `break`, `continue`, and `pass`.
+10. Demonstrate a `for-else` loop and explain when its `else` block runs.
 
-## Conclusion
+## 12. Quick Revision
 
-Loops are an essential concept in Python programming. They help execute repetitive tasks efficiently and reduce code duplication.
-
-Understanding `for` loops, `while` loops, and loop control statements provides a strong foundation for learning Python.
+| Concept | Purpose |
+|---|---|
+| `for` | Iterates over an iterable |
+| `while` | Repeats while a condition is true |
+| `range()` | Generates a sequence of integers |
+| `break` | Exits the nearest loop |
+| `continue` | Skips to the next iteration |
+| `pass` | Does nothing; acts as a placeholder |
+| Nested loop | A loop inside another loop |
+| Loop `else` | Runs after normal completion, not after `break` |

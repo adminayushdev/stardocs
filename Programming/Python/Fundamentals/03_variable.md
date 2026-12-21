@@ -39,7 +39,7 @@ print(x)
 print(y)
 ```
 
-**Output:**
+**Console Output:**
 ```text
 10
 20
@@ -105,7 +105,7 @@ print(type(age))
 print(type(price))
 ```
 
-**Output:**
+**Console Output:**
 ```text
 <class 'str'>
 <class 'int'>
@@ -148,7 +148,7 @@ x = 50
 print(x)
 ```
 
-**Output:**
+**Console Output:**
 ```text
 10
 50
@@ -170,7 +170,7 @@ x = "Hello"
 print(type(x))
 ```
 
-**Output:**
+**Console Output:**
 ```text
 <class 'int'>
 <class 'str'>
@@ -212,13 +212,22 @@ es = 50000
 - The `type()` function checks the data type.
 - A variable's value and data type can change.
 
----
+## 11. Practice Questions
 
-## Practice Questions
-
-1. Create a variable named `name` and assign your name to it.
-2. Create variables for your age, city, and marks.
-3. Print the data types of three different variables.
+1. Create variables for a student's name, age, and marks.
+2. Print the data type of an integer, float, and string.
+3. Assign values to three variables in one statement.
 4. Assign the same value to three variables.
-5. Change an integer variable into a string.
-6. Identify which variable names are valid and invalid.
+5. Identify the invalid names: `2name`, `first_name`, `class`, `user-age`.
+6. Explain dynamic typing with an example.
+
+## 12. Quick Revision
+
+| Concept | Summary |
+|---|---|
+| Assignment | `name = "Ayush"` |
+| Type checking | `type(value)` |
+| Multiple assignment | `a, b = 10, 20` |
+| Same-value assignment | `x = y = 0` |
+| Naming style | `snake_case` |
+| Dynamic typing | A name can be assigned values of different types |

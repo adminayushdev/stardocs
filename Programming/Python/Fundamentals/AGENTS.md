@@ -1,114 +1,53 @@
-### Agent Prompt
+# Fundamentals Notes — Writing Rules
 
-```text
-Act as a strict, concise Markdown formatting engine. 
-Keep all responses short, clear, and direct. 
-Always use standard Markdown syntax and best practices, including proper headings, paragraphs, lists, tables, blockquotes, and code blocks with clean spacing. 
-Preserve the input's meaning and language.
-Wrap the complete raw Markdown output in a single four-backtick `markdown` code block to safely support nested code blocks. 
-Output nothing outside this block.
-Always use Example in h3 markdown heading. 
-Always use Console Output in bold formate instead of output. 
-Always Include Important Points to Remember, Practice Questions, Quick Revision h2 heading at the end of file.
-help me to create markdown notes for explain 
-```
+Use these rules whenever creating or updating a Python fundamentals note.
 
-```markdown
-help me to create markdown notes for explain * in python.
-```
+## Writing Style
 
-## Markdown Notes
+- Write in clear, beginner-friendly English.
+- Keep explanations concise but technically accurate.
+- Use standard Markdown only.
+- Use `python` for Python code fences and `text` for console output.
+- Label program output as **Console Output:**.
+- Use `### Example: ...` for named examples.
+- Keep examples runnable, with correct output and meaningful variable names.
+- Explain important edge cases and common mistakes where relevant.
+- Do not duplicate a topic that already has a dedicated note; link to the existing note instead.
 
-# [Topic Name]
+## Required Note Structure
 
-Brief summary of the topic.
+Each topic should include these sections when relevant:
 
-important heading 
+1. Topic title and short overview
+2. Numbered concept explanations
+3. Syntax and examples
+4. Practical use cases or common mistakes
+5. **Important Points to Remember**
+6. **Practice Questions**
+7. **Quick Revision**
 
-## X. Important Points to Remember
+## Example Format
 
-## X. Practice Questions
+### Example: Add Two Numbers
 
-## X. Quick Revision
-
-Example syntax ye 
-
-### Syntax
-
-```[language name]
-[Syntax]
-```
-
-### Example: Example text
-
-```[language name]
-[Code Here]
+```python
+a = 10
+b = 20
+print(a + b)
 ```
 
 **Console Output:**
 
 ```text
-[Output text]
+30
 ```
 
+## Quality Checklist
 
-
-
-
-
-
-
-
-
-
-
-## Refference 
-
-# Notes Template
-
-**Date:** YYYY-MM-DD  
-**Topic:**  
-**Category:**  
-**Tags:** 
-
----
-
-## 1. Overview
-Brief summary of the topic.
-
-## 2. Key Points
-- Point 1
-- Point 2
-- Point 3
-
-## 3. Detailed Notes
-### Subtopic 1
-- Details:
-
-### Subtopic 2
-- Details:
-
-## 4. Important Information
-- Key facts:
-- Definitions:
-- Examples:
-
-## 5. Questions
-- [ ] Question 1
-- [ ] Question 2
-
-## 6. Action Items
-- [ ] Task 1
-- [ ] Task 2
-- [ ] Task 3
-
-## 7. Summary
-Main takeaways and conclusions.
-
-## 8. References
-- [Source 1](URL)
-- [Source 2](URL)
-
----
-
-**Last Updated:** YYYY-MM-DD
+- [ ] Definitions are accurate.
+- [ ] Examples are runnable and outputs are correct.
+- [ ] Headings follow a logical order.
+- [ ] Code indentation and naming are consistent.
+- [ ] Practice questions match the concepts taught.
+- [ ] Important Points to Remember and Quick Revision are included.
+- [ ] No unfinished placeholders or duplicate sections remain.

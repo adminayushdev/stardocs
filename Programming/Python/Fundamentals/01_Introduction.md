@@ -73,3 +73,29 @@ Python is a high-level, interpreted, and general-purpose programming language. I
 - **Limited Mobile Development:** Python has fewer commonly used mobile development options compared to some other programming languages.
 - **Runtime Errors:** Certain errors are discovered only when the relevant code is executed.
 - **Concurrency Limitations:** In standard CPython builds, the Global Interpreter Lock (GIL) can limit parallel execution of Python threads for CPU-bound tasks.
+
+## 7. Important Points to Remember
+
+1. Python is a high-level, general-purpose programming language.
+2. Python emphasises readable syntax and indentation.
+3. Python is dynamically typed; variable types do not need explicit declarations.
+4. Python supports procedural, object-oriented, and functional programming styles.
+5. Python is used in web development, automation, data science, and AI.
+
+## 8. Practice Questions
+
+1. What is Python, and who created it?
+2. What does dynamically typed mean?
+3. List five features and five applications of Python.
+4. Name two advantages and two limitations of Python.
+5. Write a program that displays `Hello, Python!`.
+
+## 9. Quick Revision
+
+| Concept | Summary |
+|---|---|
+| Creator | Guido van Rossum |
+| First public release | Python 0.9.0 (1991) |
+| Type system | Dynamically typed |
+| Programming styles | Procedural, object-oriented, functional |
+| Common uses | Web, automation, data, AI, scientific computing |

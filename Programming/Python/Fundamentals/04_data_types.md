@@ -324,7 +324,7 @@ print(type(price))
 print(type(is_active))
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 <class 'str'>
@@ -365,7 +365,7 @@ print(isinstance(age, int))
 print(isinstance(age, str))
 ```
 
-**Output:**
+**Console Output:**
 
 ```text
 True
@@ -509,7 +509,7 @@ print(name)
 
 ---
 
-## 15. Key Points to Remember
+## 15. Important Points to Remember
 
 1. Python is a dynamically typed programming language.
 2. Every value in Python has a data type.
@@ -537,4 +537,19 @@ print(name)
 9. How can you check the data type of a variable?
 10. What is the purpose of `None` in Python?
 
-**Conclusion:** Data types are fundamental building blocks of Python programming. Understanding them helps you store, manipulate, and process different kinds of data effectively.
+## 17. Quick Revision
+
+| Category | Types / Examples |
+|---|---|
+| Numeric | `int`, `float`, `complex` |
+| Text | `str` |
+| Boolean | `bool` |
+| Sequence | `list`, `tuple`, `range` |
+| Mapping | `dict` |
+| Set | `set`, `frozenset` |
+| Binary | `bytes`, `bytearray`, `memoryview` |
+| Special | `NoneType` |
+| Mutable examples | `list`, `dict`, `set`, `bytearray` |
+| Immutable examples | `int`, `float`, `str`, `tuple`, `bytes` |
+
+**Conclusion:** Data types define how values are represented and which operations are available. Understanding mutability and type conversion is especially important.

@@ -33,7 +33,7 @@ def greet():
 greet()
 ```
 
-**Output:**
+**Console Output:**
 ```text
 Hello, World!
 ```
@@ -148,7 +148,7 @@ result = add(10, 20)
 print(result)
 ```
 
-**Output:**
+**Console Output:**
 ```text
 30
 ```
@@ -179,7 +179,7 @@ square = lambda x: x * x
 print(square(5))
 ```
 
-**Output:**
+**Console Output:**
 ```text
 25
 ```
@@ -197,7 +197,7 @@ def factorial(n):
 print(factorial(5))
 ```
 
-**Output:**
+**Console Output:**
 ```text
 120
 ```
@@ -256,7 +256,16 @@ print(add.__doc__)
 - Return values when they are needed for further operations.
 - Follow Python naming conventions (`snake_case`).
 
-## 13. Practice Questions
+## 13. Important Points to Remember
+
+1. Define a function with `def` and call it using its name followed by parentheses.
+2. Parameters are names in a function definition; arguments are values passed to a call.
+3. `return` sends a result to the caller; `print()` displays information.
+4. A function without an explicit `return` returns `None`.
+5. `*args` collects extra positional arguments; `**kwargs` collects extra keyword arguments.
+6. Recursive functions need a base case to stop recursion.
+
+## 14. Practice Questions
 
 1. Create a function to add two numbers.
 2. Create a function to check whether a number is even or odd.
@@ -269,4 +278,17 @@ print(add.__doc__)
 
 ---
 
-**Key Takeaway:** Functions make Python programs reusable, organized, readable, and easier to maintain.
+## 15. Quick Revision
+
+| Concept | Summary |
+|---|---|
+| Define | `def greet():` |
+| Call | `greet()` |
+| Parameter | Name in the function definition |
+| Argument | Value passed to a function |
+| Return | Sends a value back to the caller |
+| `*args` | Collects extra positional arguments |
+| `**kwargs` | Collects extra keyword arguments |
+| Lambda | Small anonymous function expression |
+| Recursion | A function calling itself |
+| Docstring | Documentation string describing an object |

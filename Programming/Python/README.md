@@ -11,7 +11,7 @@ Python is a high-level, interpreted, general-purpose programming language known 
 ## 📚 What's Inside?
 
 - **Fundamentals** — Syntax, variables, data types, operators, and control flow.
-- **Data Structures** — Lists, tuples, sets, dictionaries, and strings.
+- **Data Structures** — Strings, lists, tuples, sets, dictionaries, arrays, stacks, queues, linked lists, trees, heaps, graphs, and hash tables. See [Data Structure Notes](Data_Structure/README.md).
 - **Functions** — Functions, arguments, lambda expressions, and recursion.
 - **OOP** — Classes, objects, inheritance, polymorphism, and encapsulation.
 - **Modules & Packages** — Imports, built-in modules, and package management.
