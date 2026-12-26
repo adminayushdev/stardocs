@@ -10,14 +10,10 @@ Python is a high-level, interpreted, general-purpose programming language known 
 
 ## 📚 What's Inside?
 
-- **Fundamentals** — Syntax, variables, data types, operators, and control flow.
+- **Fundamentals** — Syntax, variables, data types, operators, and control flow. See [Fundamentals Notes](Fundamentals/README.md).
 - **Data Structures** — Strings, lists, tuples, sets, dictionaries, arrays, stacks, queues, linked lists, trees, heaps, graphs, and hash tables. See [Data Structure Notes](Data_Structure/README.md).
-- **Functions** — Functions, arguments, lambda expressions, and recursion.
-- **OOP** — Classes, objects, inheritance, polymorphism, and encapsulation.
-- **Modules & Packages** — Imports, built-in modules, and package management.
-- **File Handling** — Reading, writing, and managing files.
-- **Advanced Python** — Decorators, generators, iterators, and context managers.
-- **Libraries & Frameworks** — Exploring useful Python libraries and frameworks.
+- **Advanced Python** — OOP, exception handling, file handling, packages, and modules. See [Advance](Advance/).
+- **Courses** — Short Python courses with practice notes.
 - **Projects** — Practical implementations and experiments.
 
 ## 📂 Repository Structure
@@ -25,7 +21,10 @@ Python is a high-level, interpreted, general-purpose programming language known 
 ```text
 Python/
 ├── README.md                  # Python documentation overview
-├── Courses/                   # Python Short Courses 
+├── Advance/                   # Advanced topics (OOP, exceptions, file handling, packages, modules)
+├── Courses/                   # Python short courses
+├── Data_Structure/            # Data structures and algorithms
+├── Fundamentals/              # Core Python concepts
 └── Projects/                  # Practical implementations
 ```
 

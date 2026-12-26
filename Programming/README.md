@@ -24,8 +24,7 @@ The goal of this section is to develop strong programming fundamentals and conti
 ```text
 Programming/
 ├── README.md              # Programming overview and documentation
-├── Python/                # Python documentation and examples
-└── assets/                # Core programming concepts and principles
+└── Python/                # Python documentation and examples
 ```
 
 Each folder contains dedicated documentation, code examples, explanations, practical implementations, and useful learning resources.

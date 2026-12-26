@@ -21,7 +21,8 @@ The goal is to build a well-organized knowledge base that helps me track my prog
 
 ```text
 StarDocs/
-├── README.md
+├── README.md                 # StarDocs overview and documentation
+├── Learn/                    # Learning Material for Exploring 
 ├── Programming/              # Programming languages and concepts
 └── Web_development/          # Web development technologies and concepts
 ```

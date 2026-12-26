@@ -24,16 +24,12 @@ The goal of this section is to develop strong web development fundamentals and c
 ## 📂 Repository Structure
 
 ```text
-Web-Development/
-├── README.md
-├── 01_frontend_development.md
-├── 02_backend_development.md
-├── 03_database_development.md
-├── 04_full_stack_development.md
-├── 05_ui_ux_development.md
-├── 06_api_development.md
-├── 07_devops_cloud_development.md
-└── 08_web_security_development.md
+Web_development/
+├── README.md                 # Web development overview and documentation
+├── Frontend/                 # Frontend Technologies
+├── Backend/                  # Backend Technologies
+├── Database/                 # Database Technologies
+└── Technology/               # Web development technologies and concepts
 ```
 
 ## 🌱 My Learning Approach
