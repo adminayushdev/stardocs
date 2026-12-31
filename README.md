@@ -24,7 +24,7 @@ StarDocs/
 ├── README.md                 # StarDocs overview and documentation
 ├── Learn/                    # Learning Material for Exploring 
 ├── Programming/              # Programming languages and concepts
-└── Web_development/          # Web development technologies and concepts
+└── Development/              # Web development technologies and concepts
 ```
 
 Each category contains dedicated folders for individual technologies and topics, with their own documentation, practical examples, and relevant resources.
@@ -52,3 +52,4 @@ If you find something useful, feel free to explore and learn along!
 **StarDocs — Every Project Has a Learning Story.** 🚀
 
 *Maintained by Ayush Gupta*
+

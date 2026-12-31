@@ -24,7 +24,7 @@ The goal of this section is to develop strong web development fundamentals and c
 ## 📂 Repository Structure
 
 ```text
-Web_development/
+Development/
 ├── README.md                 # Web development overview and documentation
 ├── Frontend/                 # Frontend Technologies
 ├── Backend/                  # Backend Technologies
